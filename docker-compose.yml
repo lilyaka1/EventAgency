@@ -11,12 +11,34 @@ services:
       - "${POSTGRES_PORT:-5433}:5432"
     volumes:
       - event_agency_data:/var/lib/postgresql/data
-      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-event_agency_app} -d ${POSTGRES_DB:-event_agency}"]
       interval: 5s
       timeout: 5s
       retries: 20
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: event-agency-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-event_agency}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:-event_agency_app}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-event_agency_password}
+    ports:
+      - "${APP_PORT:-8080}:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/actuator/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
 
 volumes:
   event_agency_data:

@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Event Agency</title><style>body{font-family:system-ui;margin:0;background:#f3f5f7}header{background:#1f2937;color:white;padding:16px 24px}main{max-width:1100px;margin:auto;padding:20px}.card{background:white;border-radius:10px;padding:16px;margin-bottom:16px;box-shadow:0 2px 8px #0001}input,select,button{padding:9px;margin:4px}table{width:100%;border-collapse:collapse}th,td{padding:8px;border-bottom:1px solid #ddd;text-align:left}.hidden{display:none}</style></head>
+<body><header><b>Event Agency</b></header><main>
+<section id="login" class="card"><h2>Вход</h2><input id="email" type="email" placeholder="Email" value="admin@eventagency.ru"><input id="password" type="password" placeholder="Пароль"><button onclick="login()">Войти</button></section>
+<section id="app" class="hidden"><div class="card"><input id="search" placeholder="Поиск"><select id="archived"><option value="">Все записи</option><option value="false">Активные</option><option value="true">Архив</option></select><button onclick="loadEvents()">Найти</button><button onclick="logout()">Выйти</button></div>
+<div class="card"><table><thead><tr><th>Код</th><th>Название</th><th>Тип</th><th>Статус</th><th>Бюджет</th><th>Приоритет</th><th>Архив</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</main><script src="/app.js"></script></body></html>

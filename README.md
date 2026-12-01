@@ -2,6 +2,23 @@
 
 Настольная информационная система агентства мероприятий на JavaFX, PostgreSQL и JDBC.
 
+## Backend КР №3
+
+Проект дополнен Spring Boot REST API и веб-интерфейсом:
+
+- Swagger: `http://localhost:8080/swagger-ui.html`
+- Web UI: `http://localhost:8080/`
+- Health: `http://localhost:8080/actuator/health`
+- API: `http://localhost:8080/api`
+
+Docker-запуск:
+
+```bash
+export JAVA_HOME=$(/usr/libexec/java_home 21)
+mvn clean package -DskipTests
+docker compose --env-file .env -f docker-compose.yml up -d --build --wait
+```
+
 ## Запуск PostgreSQL
 
 Через Docker:
