@@ -15,7 +15,7 @@ public class SecurityConfig {
  @Bean PasswordEncoder passwordEncoder(){return new BCryptPasswordEncoder();}
  @Bean SecurityFilterChain chain(HttpSecurity http,JwtAuthenticationFilter jwt)throws Exception{
   http.csrf(c->c.disable()).cors(c->c.configurationSource(cors())).sessionManagement(s->s.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
-  http.authorizeHttpRequests(a->a.requestMatchers("/api/auth/login","/api/auth/refresh","/","/index.html","/css/**","/js/**",
+  http.authorizeHttpRequests(a->a.requestMatchers("/api/auth/login","/api/auth/refresh","/","/index.html","/app.js","/css/**","/js/**",
    "/swagger-ui/**","/swagger-ui.html","/v3/api-docs/**","/actuator/health").permitAll().anyRequest().authenticated());
   http.exceptionHandling(e->e.authenticationEntryPoint((r,s,x)->s.sendError(HttpServletResponse.SC_UNAUTHORIZED,"Требуется авторизация")));
   http.addFilterBefore(jwt,UsernamePasswordAuthenticationFilter.class);

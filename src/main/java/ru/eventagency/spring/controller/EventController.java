@@ -16,7 +16,7 @@ public class EventController {
  @RequestParam(required=false)String type,@RequestParam(required=false)String tag,@RequestParam(required=false)Boolean archived,@RequestParam(required=false)Boolean paid,
  @RequestParam(required=false)String priority,@RequestParam(required=false)BigDecimal minBudget,@RequestParam(required=false)BigDecimal maxBudget,
  @RequestParam(defaultValue="0")int page,@RequestParam(defaultValue="20")int size,@RequestParam(required=false)String sort){
-  return service.list(q,clientId,status,type,tag,archived,paid,priority,minBudget,maxBudget,page,size,sort).map(service::response);
+  return service.listResponses(q,clientId,status,type,tag,archived,paid,priority,minBudget,maxBudget,page,size,sort);
  }
  @GetMapping("/{id}") public EventResponse get(@PathVariable UUID id){return service.response(service.get(id));}
  @PostMapping @PreAuthorize("hasAnyAuthority('ROLE_EDITOR','ROLE_ADMIN')") public ResponseEntity<EventResponse> create(@Valid @RequestBody EventRequest r){return ResponseEntity.status(HttpStatus.CREATED).body(service.response(service.create(r))); }

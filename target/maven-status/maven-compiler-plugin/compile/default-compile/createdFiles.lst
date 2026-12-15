@@ -38,6 +38,7 @@ ru/eventagency/repository/EventStore.class
 ru/eventagency/util/ExcelExporter.class
 ru/eventagency/error/GlobalExceptionHandler$ErrorBody.class
 ru/eventagency/fx/EventController$1.class
+ru/eventagency/spring/controller/ClientController.class
 ru/eventagency/dto/AuthDtos$UserRequest.class
 ru/eventagency/dto/AuthDtos$RefreshRequest.class
 ru/eventagency/util/DatabaseManager.class

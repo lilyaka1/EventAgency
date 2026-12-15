@@ -32,6 +32,9 @@ public class EventService {
   };
   return events.findAll(specQuery,PageRequest.of(page,size,spec));
  }
+ @Transactional(readOnly=true) public Page<EventResponse> listResponses(String q,Long clientId,String status,String type,String tag,Boolean archived,Boolean paid,String priority,BigDecimal minBudget,BigDecimal maxBudget,int page,int size,String sort){
+  return list(q,clientId,status,type,tag,archived,paid,priority,minBudget,maxBudget,page,size,sort).map(this::response);
+ }
  @Transactional public Event create(EventRequest r){if(events.findByExternalCode(r.externalCode()).isPresent())throw new ApiException(HttpStatus.CONFLICT,"Внешний код уже существует");Event e=new Event();e.setId(UUID.randomUUID());apply(e,r);return events.save(e);}
  @Transactional public Event update(UUID id,EventRequest r){Event e=get(id);if(r.version()!=null&&r.version()!=e.getVersion())throw new ApiException(HttpStatus.CONFLICT,"Запись была изменена");apply(e,r);e.touch();return events.save(e);}
  private void apply(Event e,EventRequest r){e.setExternalCode(r.externalCode());e.setClient(clients.findById(r.clientId()).orElseThrow(()->new ApiException(HttpStatus.NOT_FOUND,"Клиент не найден")));e.setEventType(types.findByCode(r.eventType()).orElseThrow(()->new ApiException(HttpStatus.BAD_REQUEST,"Неизвестный тип")));e.setEventStatus(statuses.findByCode(r.eventStatus()).orElseThrow(()->new ApiException(HttpStatus.BAD_REQUEST,"Неизвестный статус")));e.setTitle(r.title());e.setEventDate(r.eventDate());e.setBudget(r.budget());e.setGuestCount(r.guestCount()==null?0:r.guestCount());e.setPaid(Boolean.TRUE.equals(r.paid()));e.setDescription(r.description());e.setPriority(calculatePriority(r.budget(),Boolean.TRUE.equals(r.paid())));Set<EventTag> set=new HashSet<>();if(r.tags()!=null)for(String n:r.tags())if(n!=null&&!n.isBlank())set.add(tags.findByNameIgnoreCase(n.trim()).orElseGet(()->tags.save(new EventTag(n.trim()))));e.setTags(set);}
