@@ -1,0 +1,38 @@
+ru.eventagency.android.app-activity-1.10.1-0 /Users/lilyaka/.gradle/caches/8.13/transforms/02b009f9553812ba3739515548156b24/transformed/activity-1.10.1/res
+ru.eventagency.android.app-core-ktx-1.13.0-1 /Users/lilyaka/.gradle/caches/8.13/transforms/02cc5d500953c08c5b9e89ca900e3f91/transformed/core-ktx-1.13.0/res
+ru.eventagency.android.app-core-1.13.0-2 /Users/lilyaka/.gradle/caches/8.13/transforms/0a442df3b823586b7b45366d3f7198cf/transformed/core-1.13.0/res
+ru.eventagency.android.app-fragment-1.5.4-3 /Users/lilyaka/.gradle/caches/8.13/transforms/10f580b8ac9b6b646755dd5cfac55887/transformed/fragment-1.5.4/res
+ru.eventagency.android.app-lifecycle-viewmodel-2.6.2-4 /Users/lilyaka/.gradle/caches/8.13/transforms/23a24450aa3e0038e2e2cdd86aac670f/transformed/lifecycle-viewmodel-2.6.2/res
+ru.eventagency.android.app-lifecycle-livedata-core-2.6.2-5 /Users/lilyaka/.gradle/caches/8.13/transforms/37323a25e98c8c13a531b77a8760e4f6/transformed/lifecycle-livedata-core-2.6.2/res
+ru.eventagency.android.app-lifecycle-process-2.6.2-6 /Users/lilyaka/.gradle/caches/8.13/transforms/373767f4b1c1e9e2b89adf3a94391966/transformed/lifecycle-process-2.6.2/res
+ru.eventagency.android.app-material-1.12.0-7 /Users/lilyaka/.gradle/caches/8.13/transforms/375bd453e1a715ef45c568d4b0b46521/transformed/material-1.12.0/res
+ru.eventagency.android.app-coordinatorlayout-1.1.0-8 /Users/lilyaka/.gradle/caches/8.13/transforms/3a20a8566657c6853b17a1eed699b1ee/transformed/coordinatorlayout-1.1.0/res
+ru.eventagency.android.app-swiperefreshlayout-1.1.0-9 /Users/lilyaka/.gradle/caches/8.13/transforms/42329e833f54d50308acad2c789b4f9a/transformed/swiperefreshlayout-1.1.0/res
+ru.eventagency.android.app-customview-poolingcontainer-1.0.0-10 /Users/lilyaka/.gradle/caches/8.13/transforms/42b84e96c29eb1ac02ff0e913d42461a/transformed/customview-poolingcontainer-1.0.0/res
+ru.eventagency.android.app-savedstate-1.2.1-11 /Users/lilyaka/.gradle/caches/8.13/transforms/5006ae1a9b4aefd2973a6ccf2b33ef60/transformed/savedstate-1.2.1/res
+ru.eventagency.android.app-transition-1.5.0-12 /Users/lilyaka/.gradle/caches/8.13/transforms/57b5984e116ddebaf52b89e341ce9442/transformed/transition-1.5.0/res
+ru.eventagency.android.app-emoji2-views-helper-1.3.0-13 /Users/lilyaka/.gradle/caches/8.13/transforms/5d8c6a664238e663c658b047cb7d7e26/transformed/emoji2-views-helper-1.3.0/res
+ru.eventagency.android.app-annotation-experimental-1.4.0-14 /Users/lilyaka/.gradle/caches/8.13/transforms/684467f454faec9bc5d1cf3cc883ec5b/transformed/annotation-experimental-1.4.0/res
+ru.eventagency.android.app-drawerlayout-1.1.1-15 /Users/lilyaka/.gradle/caches/8.13/transforms/7b24e1314228ef9a88fc29a881a5d97a/transformed/drawerlayout-1.1.1/res
+ru.eventagency.android.app-recyclerview-1.4.0-16 /Users/lilyaka/.gradle/caches/8.13/transforms/8c5bafd5e96805396897c80583153bb0/transformed/recyclerview-1.4.0/res
+ru.eventagency.android.app-core-viewtree-1.0.0-17 /Users/lilyaka/.gradle/caches/8.13/transforms/9469bba7ff6331f53a6bb352e51fb0ff/transformed/core-viewtree-1.0.0/res
+ru.eventagency.android.app-emoji2-1.3.0-18 /Users/lilyaka/.gradle/caches/8.13/transforms/957712a3dad3fddbc6d0281791ca548c/transformed/emoji2-1.3.0/res
+ru.eventagency.android.app-core-runtime-2.2.0-19 /Users/lilyaka/.gradle/caches/8.13/transforms/a04584770a49cc02449dadedd502c584/transformed/core-runtime-2.2.0/res
+ru.eventagency.android.app-appcompat-resources-1.7.0-20 /Users/lilyaka/.gradle/caches/8.13/transforms/aa58b78d93d88d677ff950e143fd6e10/transformed/appcompat-resources-1.7.0/res
+ru.eventagency.android.app-lifecycle-livedata-2.6.2-21 /Users/lilyaka/.gradle/caches/8.13/transforms/b53233ecc3c045e90efd28dfb9ff22bb/transformed/lifecycle-livedata-2.6.2/res
+ru.eventagency.android.app-appcompat-1.7.0-22 /Users/lilyaka/.gradle/caches/8.13/transforms/b53fdde436f23ce080f349958593ad2a/transformed/appcompat-1.7.0/res
+ru.eventagency.android.app-cardview-1.0.0-23 /Users/lilyaka/.gradle/caches/8.13/transforms/b8b6d42c6730402ebe1ed69b252eb7e4/transformed/cardview-1.0.0/res
+ru.eventagency.android.app-profileinstaller-1.4.0-24 /Users/lilyaka/.gradle/caches/8.13/transforms/c3414e41c0fa789944e24c97417fab07/transformed/profileinstaller-1.4.0/res
+ru.eventagency.android.app-startup-runtime-1.1.1-25 /Users/lilyaka/.gradle/caches/8.13/transforms/d6a6609be3abdf8374b0266aed4c9246/transformed/startup-runtime-1.1.1/res
+ru.eventagency.android.app-lifecycle-runtime-2.6.2-26 /Users/lilyaka/.gradle/caches/8.13/transforms/e5ae66fe9f4fee57533e2a06a3204c54/transformed/lifecycle-runtime-2.6.2/res
+ru.eventagency.android.app-constraintlayout-2.0.1-27 /Users/lilyaka/.gradle/caches/8.13/transforms/f179046f4f525c9b4418b30f5c504ee7/transformed/constraintlayout-2.0.1/res
+ru.eventagency.android.app-lifecycle-viewmodel-savedstate-2.6.2-28 /Users/lilyaka/.gradle/caches/8.13/transforms/f243c4a41cb72432325d2b203b3d5342/transformed/lifecycle-viewmodel-savedstate-2.6.2/res
+ru.eventagency.android.app-viewpager2-1.1.0-beta02-29 /Users/lilyaka/.gradle/caches/8.13/transforms/fb1baf530e7812751f119394970e8422/transformed/viewpager2-1.1.0-beta02/res
+ru.eventagency.android.app-pngs-30 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/build/generated/res/pngs/debug
+ru.eventagency.android.app-resValues-31 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/build/generated/res/resValues/debug
+ru.eventagency.android.app-updated_navigation_xml-32 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/build/generated/updated_navigation_xml/debug
+ru.eventagency.android.app-packageDebugResources-33 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+ru.eventagency.android.app-packageDebugResources-34 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+ru.eventagency.android.app-debug-35 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/build/intermediates/merged_res/debug/mergeDebugResources
+ru.eventagency.android.app-debug-36 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/src/debug/res
+ru.eventagency.android.app-main-37 /Users/lilyaka/Desktop/раб.тетради/пкс/sem3/event agency/android-client/app/src/main/res
